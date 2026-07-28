@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://reference-u2u0d3.indocuan.online/sitemap.xml
